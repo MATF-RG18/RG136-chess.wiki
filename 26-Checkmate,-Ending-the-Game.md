@@ -17,3 +17,5 @@ Note: There was a bug with this at this point where I checked for mate for the w
 If one of the ending conditions above is reached, the game automatically resets on the next key press.
 
 If a king is under check, the player can no longer play any moves that don't remove that check.
+
+![Midgame](https://github.com/MATF-RG18/RG136-chess/blob/master/Screenshots/03%20Mid-game%20Position.png?raw=true)
