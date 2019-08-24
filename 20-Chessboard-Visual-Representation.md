@@ -1,4 +1,4 @@
-We finally see something in our so far abandoned, empty window, and it's the chessboard.
+We finally see something in our so far abandoned, empty window, and it's the chessboard!
 
 ![Chessboard](https://github.com/MATF-RG18/RG136-chess/blob/master/Screenshots/01%20Chessboard%20Visual%20Representation.png?raw=true)
 
