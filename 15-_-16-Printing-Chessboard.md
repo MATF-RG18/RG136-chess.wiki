@@ -11,3 +11,5 @@ BRa8 BNb8 BBc8 BQd8 BKe8 BBf8 BNg8 BRh8
 ```
 
 This function is available in the current version of the game to anyone editing the code, but since it was essentially a debugging tool it's not printed out by default.
+
+Because I got a bit carried away copy-pasting before, in commit `16 - Fixed Notation Errors` I changed it so that all the pieces wouldn't be Queens.
