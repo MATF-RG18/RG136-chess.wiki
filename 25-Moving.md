@@ -1,0 +1,1 @@
+Moving logic was very faulty for most pieces, which I realized as soon as I could play the game visually. This commit fixed a lot of bugs I made previously, mostly through logical error.
