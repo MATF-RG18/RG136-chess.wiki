@@ -1,1 +1,15 @@
-Welcome to the RG136-chess wiki!
+### Commit Log
+* [01 - 05 Commits - Scrapped Version](https://github.com/MATF-RG18/RG136-chess/wiki/01_05-Commits-_--Scrapped-Version)
+* [06 - Chess Piece Class](https://github.com/MATF-RG18/RG136-chess/wiki/06-Chess-Piece-Class)
+* [07 Virtual Function Structure](https://github.com/MATF-RG18/RG136-chess/wiki/07-Virtual-Function-Structure)
+* [08 ChessPiece and King Classes](https://github.com/MATF-RG18/RG136-chess/wiki/08-ChessPiece-and-King-Classes)
+* [09 - 14 Commits - Individual Piece Classes Initial Implementations](https://github.com/MATF-RG18/RG136-chess/wiki/09-_-14-Individual-Piece-Classes-Initial-Implementations)
+* [15 _ 16 Commits _ Printing Chessboard](https://github.com/MATF-RG18/RG136-chess/wiki/15-_-16-Commits-_-Printing-Chessboard)
+* [17 Castling & more memleak fixes](https://github.com/MATF-RG18/RG136-chess/wiki/17-Castling-&-more-memleak-fixes)
+* [18 Move class](https://github.com/MATF-RG18/RG136-chess/wiki/18-Move-class)
+* [19 Game class & testing move and undo](https://github.com/MATF-RG18/RG136-chess/wiki/19-Game-class-&-testing-move-and-undo)
+* [20 Chessboard Visual Representation](https://github.com/MATF-RG18/RG136-chess/wiki/20-Chessboard-Visual-Representation)
+* [21 Creating Pieces in Blender](https://github.com/MATF-RG18/RG136-chess/wiki/21-Creating-Pieces-in-Blender)
+* [22 Majorly Broken Wavefront .obj parser](https://github.com/MATF-RG18/RG136-chess/wiki/22-Majorly-Broken-Wavefront-.obj-parser)
+* [23 Display WIP](https://github.com/MATF-RG18/RG136-chess/wiki/23-Display-WIP)
+* [24 Selecting Field Visually](https://github.com/MATF-RG18/RG136-chess/wiki/24-Selecting-Field-Visually)
