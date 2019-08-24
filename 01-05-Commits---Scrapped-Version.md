@@ -1,0 +1,1 @@
+I didn't quite think design of this game through at this point, so the code became rather unreadable and cumbersome to edit. I've since thought of a better way of structuring this project, so everything within these commits did not make the final cut. You can completely ignore them.
