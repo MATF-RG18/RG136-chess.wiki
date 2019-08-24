@@ -12,4 +12,4 @@ Because I was lazy at this point, there was a memory leak in a `ChessPiece` cons
 //HACK: Leaking memory
 this->field = *(new Field(file,rank));
 ```
-which I fixed in the next commit.
+which I fixed in the following commits.
