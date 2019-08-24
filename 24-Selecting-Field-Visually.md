@@ -1,0 +1,1 @@
+The lovely rosy-colored selection highlight has been added to the game.
